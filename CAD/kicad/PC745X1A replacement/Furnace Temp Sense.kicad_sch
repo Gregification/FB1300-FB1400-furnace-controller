@@ -1354,7 +1354,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "3 circuits (left to right)\n	1. opamp regulator, ~10mV base, (programmable gain: x1,2,4,8,16,32)\n	2. thermistor directly on cold junction conductor\n	3. thermocouple output filtering\n- ferrite to protect circuit#1 against ESD on J10, but still allow DC regulation of THERM-\n- circuit#1 needed to minimise THERM- bias voltage to allow maximum ADC gain\n\nthermocouple / current-path detection on J10 done though software\n	- bias is applied to THERM_Vout using burn-out current source internal to MCU\n	- if thermocouple is present, THERM_Vout will stabalize within (-18, 75)mV of THERM_CH_Vref"
+	(text "3 circuits (left to right)\n	1. opamp regulator, ~10mV base, (programmable gain: x1,2,4,8,16,32)\n	2. thermistor directly on cold junction conductor\n	3. thermocouple output filtering\n- ferrite to protect circuit#1 against ESD on J701, but still allow DC regulation of THERM-\n- circuit#1 needed to minimise THERM- bias voltage to allow maximum ADC gain\n\nthermocouple / current-path detection on J10 done though software\n	- bias is applied to THERM_Vout using burn-out current source internal to MCU\n	- if thermocouple is present, THERM_Vout will stabalize within (-18, 75)mV of THERM_CH_Vref"
 		(exclude_from_sim no)
 		(at 26.162 106.934 0)
 		(effects
@@ -1460,6 +1460,12 @@
 		(uuid "67aa6f06-5a2d-4023-a329-d40ef02957cf")
 	)
 	(junction
+		(at 138.43 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81ae6232-3a95-4da7-aa02-bcee443ac106")
+	)
+	(junction
 		(at 135.89 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1472,22 +1478,16 @@
 		(uuid "974cfa73-7ac0-48fd-a6d2-778a0c9265bf")
 	)
 	(junction
-		(at 135.89 59.69)
+		(at 133.35 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b3c38969-0b8b-4b44-bf7d-3b9d9121aa6e")
+		(uuid "a6f79390-9957-439c-9b58-dda9573ef582")
 	)
 	(junction
 		(at 82.55 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f012878f-f30e-4795-a435-79af905751bf")
-	)
-	(junction
-		(at 135.89 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1df6644-540e-4a31-b908-892194246be7")
 	)
 	(junction
 		(at 99.06 59.69)
@@ -1593,6 +1593,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 59.69) (xy 148.59 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c3904a4-7466-426b-84be-7fd3558d2da3")
+	)
+	(wire
+		(pts
 			(xy 111.76 64.77) (xy 111.76 62.23)
 		)
 		(stroke
@@ -1653,6 +1663,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 73.66) (xy 138.43 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "364f17d7-6b58-47ee-a94d-7d8e7a473981")
+	)
+	(wire
+		(pts
 			(xy 135.89 86.36) (xy 135.89 87.63)
 		)
 		(stroke
@@ -1673,7 +1693,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 74.93) (xy 133.35 73.66)
+			(xy 133.35 59.69) (xy 133.35 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1733,16 +1753,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 73.66) (xy 135.89 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66039d6e-fb8e-4ceb-bda2-3b6aea425028")
-	)
-	(wire
-		(pts
 			(xy 82.55 49.53) (xy 110.49 49.53)
 		)
 		(stroke
@@ -1783,7 +1793,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 62.23) (xy 138.43 74.93)
+			(xy 138.43 62.23) (xy 138.43 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1853,7 +1863,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 148.59 59.69)
+			(xy 73.66 59.69) (xy 133.35 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1913,33 +1923,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 135.89 73.66)
+			(xy 135.89 73.66) (xy 138.43 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ccf8575a-a625-4059-8f9f-80460b0ecd67")
+		(uuid "ede4e83b-ac0a-475c-ac37-1b64fe334118")
 	)
 	(wire
 		(pts
-			(xy 135.89 73.66) (xy 135.89 74.93)
+			(xy 135.89 74.93) (xy 135.89 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d251ca21-c5d6-43e1-bfa4-50149e4c03ef")
-	)
-	(wire
-		(pts
-			(xy 73.66 59.69) (xy 135.89 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2c5e235-4316-4e28-a11f-3deaaee647cc")
+		(uuid "f0be8411-0d2a-471b-b9f0-72d215f9bac7")
 	)
 	(image
 		(at 75.692 161.798)

@@ -4105,13 +4105,13 @@
 		(uuid "46bc61e1-fbe0-49d4-9b13-375852e4d4bb")
 	)
 	(junction
-		(at 88.9 125.73)
+		(at 71.12 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e0ed220-2dbd-4dc1-a270-c30aa0b360d2")
 	)
 	(junction
-		(at 81.28 144.78)
+		(at 63.5 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59111c2b-d373-45d0-a8e2-5a69cbdfc869")
@@ -4123,7 +4123,7 @@
 		(uuid "59ca5d65-e7a4-43be-95e4-c5a60b215ef0")
 	)
 	(junction
-		(at 66.04 144.78)
+		(at 48.26 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68adf7f6-470f-4b37-b7ee-b72076f873b9")
@@ -4147,7 +4147,7 @@
 		(uuid "92e1626f-8b6d-4edd-8b2b-75953155f3f5")
 	)
 	(junction
-		(at 73.66 125.73)
+		(at 55.88 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96ea6768-3cef-498c-a344-e65af6b92df3")
@@ -4159,7 +4159,7 @@
 		(uuid "a056d747-3b9b-44ea-9cb0-04dbf7b46bd4")
 	)
 	(junction
-		(at 88.9 135.89)
+		(at 71.12 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a506cc05-68e8-4f66-b2eb-3bef02231cad")
@@ -4183,7 +4183,7 @@
 		(uuid "b54dda5f-70cf-4486-aea2-e1462027c168")
 	)
 	(junction
-		(at 73.66 144.78)
+		(at 55.88 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6006584-c45a-4184-ad03-45ca12d26416")
@@ -4243,7 +4243,7 @@
 		(uuid "ec0643be-31c1-45c0-8748-b74fe3ec703b")
 	)
 	(junction
-		(at 73.66 135.89)
+		(at 55.88 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f60d2f90-4479-41b9-92cd-a4ac01255388")
@@ -4273,6 +4273,10 @@
 	(no_connect
 		(at 130.81 127)
 		(uuid "a8652f80-35e9-45f9-b3c4-7442052a98c3")
+	)
+	(no_connect
+		(at 100.33 101.6)
+		(uuid "c26d842b-f103-45b2-aa55-9e37ce4b8ac3")
 	)
 	(no_connect
 		(at 100.33 109.22)
@@ -4347,7 +4351,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 119.38) (xy 100.33 119.38)
+			(xy 55.88 119.38) (xy 100.33 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4407,7 +4411,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 129.54) (xy 81.28 130.81)
+			(xy 63.5 135.89) (xy 63.5 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4497,7 +4501,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 135.89) (xy 88.9 135.89)
+			(xy 67.31 142.24) (xy 71.12 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4537,7 +4541,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 129.54) (xy 66.04 144.78)
+			(xy 48.26 135.89) (xy 48.26 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4567,7 +4571,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 121.92) (xy 100.33 121.92)
+			(xy 71.12 121.92) (xy 100.33 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4577,7 +4581,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 135.89) (xy 73.66 135.89)
+			(xy 59.69 142.24) (xy 55.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4647,7 +4651,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 129.54) (xy 81.28 129.54)
+			(xy 48.26 135.89) (xy 63.5 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4717,7 +4721,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 144.78) (xy 66.04 144.78)
+			(xy 45.72 151.13) (xy 48.26 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4734,16 +4738,6 @@
 			(type default)
 		)
 		(uuid "5b890a27-7a24-4f60-8517-6bd090fd0b21")
-	)
-	(wire
-		(pts
-			(xy 73.66 119.38) (xy 73.66 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5be60b3a-6218-49b4-b070-95ff18a19c9a")
 	)
 	(wire
 		(pts
@@ -4764,16 +4758,6 @@
 			(type default)
 		)
 		(uuid "5d960314-2127-477b-a759-b5cc005da83f")
-	)
-	(wire
-		(pts
-			(xy 88.9 133.35) (xy 88.9 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64b819f8-9f55-4c7e-a28a-2c2d9c5b2381")
 	)
 	(wire
 		(pts
@@ -4817,7 +4801,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 125.73) (xy 73.66 135.89)
+			(xy 55.88 119.38) (xy 55.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4937,7 +4921,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 140.97) (xy 81.28 144.78)
+			(xy 63.5 147.32) (xy 63.5 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5117,6 +5101,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 121.92) (xy 71.12 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8e1661-8021-4c9d-bd62-a7374f3a5049")
+	)
+	(wire
+		(pts
 			(xy 193.04 93.98) (xy 193.04 95.25)
 		)
 		(stroke
@@ -5157,7 +5151,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 144.78) (xy 88.9 144.78)
+			(xy 63.5 151.13) (xy 71.12 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5217,7 +5211,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 144.78) (xy 73.66 144.78)
+			(xy 48.26 151.13) (xy 55.88 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5257,7 +5251,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 125.73) (xy 78.74 125.73)
+			(xy 55.88 132.08) (xy 60.96 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5307,7 +5301,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 144.78) (xy 88.9 142.24)
+			(xy 71.12 151.13) (xy 71.12 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5337,7 +5331,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 137.16) (xy 88.9 135.89)
+			(xy 71.12 143.51) (xy 71.12 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5357,7 +5351,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 125.73) (xy 88.9 125.73)
+			(xy 66.04 132.08) (xy 71.12 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5417,23 +5411,13 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 142.24) (xy 73.66 144.78)
+			(xy 55.88 148.59) (xy 55.88 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dbfdc702-edc9-4adb-8406-7c430a701810")
-	)
-	(wire
-		(pts
-			(xy 88.9 121.92) (xy 88.9 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcd3e9e5-62d2-4d11-b9e1-fc7a1edebeee")
 	)
 	(wire
 		(pts
@@ -5467,7 +5451,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 135.89) (xy 73.66 137.16)
+			(xy 55.88 142.24) (xy 55.88 143.51)
 		)
 		(stroke
 			(width 0)
@@ -5497,7 +5481,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 144.78) (xy 81.28 144.78)
+			(xy 55.88 151.13) (xy 63.5 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5597,16 +5581,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 125.73) (xy 88.9 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa3a03f5-24e3-4104-ac89-92703d594418")
-	)
-	(wire
-		(pts
 			(xy 64.77 39.37) (xy 91.44 39.37)
 		)
 		(stroke
@@ -5646,7 +5620,7 @@
 		(uuid "00e907b3-31b1-4416-a0d5-a2ca8b9be53b")
 	)
 	(label "GND"
-		(at 63.5 144.78 180)
+		(at 45.72 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5967,17 +5941,6 @@
 			(justify right)
 		)
 		(uuid "7be72181-7146-433d-ba1e-50af13b259f3")
-	)
-	(hierarchical_label "INT_N"
-		(shape output)
-		(at 100.33 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "80412e7e-b522-484c-9818-088649dc7e88")
 	)
 	(hierarchical_label "SPI"
 		(shape input)
@@ -6536,7 +6499,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 73.66 139.7 0)
+		(at 55.88 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6547,7 +6510,7 @@
 		(dnp no)
 		(uuid "150afe6c-0eb6-451f-92d8-c7fad7cd79ec")
 		(property "Reference" "C302"
-			(at 71.12 138.4362 0)
+			(at 53.34 144.7862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6558,7 +6521,7 @@
 			)
 		)
 		(property "Value" "18p"
-			(at 71.12 140.9762 0)
+			(at 53.34 147.3262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6569,7 +6532,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,7 +6543,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6591,7 +6554,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6602,7 +6565,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6613,7 +6576,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,7 +6587,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/ProductDetail/Walsin/0805N180F500CT?qs=sGAEpiMZZMsh%252B1woXyUXj9Vc%2FsqQGnyVu5vt83N1H%2FU%3D"
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6635,7 +6598,7 @@
 			)
 		)
 		(property "specs" "18pF, 50VDC, 1%, -55C, +125C"
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +6609,7 @@
 			)
 		)
 		(property "unit x10" "0.076"
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6657,7 +6620,7 @@
 			)
 		)
 		(property "unit x1" "0.13"
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6668,7 +6631,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6679,7 +6642,7 @@
 			)
 		)
 		(property "note" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6690,7 +6653,7 @@
 			)
 		)
 		(property "mouser " ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6701,7 +6664,7 @@
 			)
 		)
 		(property "unir x1" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6712,7 +6675,7 @@
 			)
 		)
 		(property "unirt x10" ""
-			(at 73.66 139.7 0)
+			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,7 +7223,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 88.9 139.7 0)
+		(at 71.12 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7270,7 +7233,7 @@
 		(dnp no)
 		(uuid "2e85e09c-eff1-4680-ab35-4a7f914c2bcb")
 		(property "Reference" "C304"
-			(at 91.44 138.4362 0)
+			(at 73.66 144.7862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7281,7 +7244,7 @@
 			)
 		)
 		(property "Value" "18p"
-			(at 91.44 140.9762 0)
+			(at 73.66 147.3262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7292,7 +7255,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7303,7 +7266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,7 +7277,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7325,7 +7288,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7336,7 +7299,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7347,7 +7310,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/ProductDetail/Walsin/0805N180F500CT?qs=sGAEpiMZZMsh%252B1woXyUXj9Vc%2FsqQGnyVu5vt83N1H%2FU%3D"
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7358,7 +7321,7 @@
 			)
 		)
 		(property "specs" "18pF, 50VDC, 1%, -55C, +125C"
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7369,7 +7332,7 @@
 			)
 		)
 		(property "unit x10" "0.076"
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,7 +7343,7 @@
 			)
 		)
 		(property "unit x1" "0.13"
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7391,7 +7354,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7402,7 +7365,7 @@
 			)
 		)
 		(property "note" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7413,7 +7376,7 @@
 			)
 		)
 		(property "mouser " ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +7387,7 @@
 			)
 		)
 		(property "unir x1" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +7398,7 @@
 			)
 		)
 		(property "unirt x10" ""
-			(at 88.9 139.7 0)
+			(at 71.12 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +7618,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal_GND24")
-		(at 81.28 135.89 0)
+		(at 63.5 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7665,7 +7628,7 @@
 		(dnp no)
 		(uuid "47c3823f-ca4d-4b04-975c-31e3019e8ab0")
 		(property "Reference" "Y301"
-			(at 83.566 130.556 0)
+			(at 65.786 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7675,7 +7638,7 @@
 			)
 		)
 		(property "Value" "Crystal_GND24"
-			(at 83.058 133.096 0)
+			(at 65.278 139.446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7686,7 +7649,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7697,7 +7660,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/294/1/ecx_1637.pdf"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7708,7 +7671,7 @@
 			)
 		)
 		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7719,7 +7682,7 @@
 			)
 		)
 		(property "note" "i just realized mouser redirects datasheet links while digikey actually direct links to the manufacturer. its over mouser-bros, glowies quepon us"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7730,7 +7693,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/ProductDetail/ECS/ECS-250-10-37-JTN-TR?qs=wd5RIQLrsJj4twaawhdQqA%3D%3D&srsltid=AfmBOooSZat7ufaqYor3ubAk9rheod9cKZi13Bf2WCkAg_ansLX3aDbZ"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7741,7 +7704,7 @@
 			)
 		)
 		(property "unit x1" "0.51"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7752,7 +7715,7 @@
 			)
 		)
 		(property "unit x10" "0.422"
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7763,7 +7726,7 @@
 			)
 		)
 		(property "mouser " ""
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7774,7 +7737,7 @@
 			)
 		)
 		(property "unir x1" ""
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7785,7 +7748,7 @@
 			)
 		)
 		(property "unirt x10" ""
-			(at 81.28 135.89 0)
+			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,175 +8802,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 88.9 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "75514e41-6377-4f1f-a203-dfb6872cf8c9")
-		(property "Reference" "R302"
-			(at 90.932 130.048 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10"
-			(at 90.932 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser" "https://www.mouser.com/ProductDetail/KOA-Speer/RK73H2ATTD10R0F?qs=sGAEpiMZZMvdGkrng054t0qbyaLLndygtMfKrqE8ToI%3D"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "specs" "10R, 150V, 250mW, 1%, 100ppm, -55C, +155C"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x1" "0.10"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x10" "0.02"
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "note" ""
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser " ""
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unir x1" ""
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unirt x10" ""
-			(at 88.9 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "09dac499-46d1-42a7-9f5e-eb92832dd25b")
-		)
-		(pin "1"
-			(uuid "2d19a333-5305-4557-83c3-68a1883e7786")
-		)
-		(instances
-			(project "PC745X1A replacement"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/f1bb6bcc-a596-42d7-896b-0536f3d684c2"
-					(reference "R302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "C_Small_2")
 		(lib_id "Device:C_Small")
 		(at 109.22 78.74 0)
@@ -9531,7 +9325,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 81.28 125.73 90)
+		(at 63.5 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9542,7 +9336,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ba46669-1257-4b74-87d0-8215848d9ddf")
 		(property "Reference" "R301"
-			(at 81.28 119.38 90)
+			(at 63.5 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9552,7 +9346,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 81.28 121.92 90)
+			(at 63.5 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9562,7 +9356,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9573,7 +9367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9584,7 +9378,7 @@
 			)
 		)
 		(property "Description" "1MR, 1%, 125mW, 100ppm, 150V, -55C, +125C"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9595,7 +9389,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/en/ProductDetail/TE-Connectivity-Holsworthy/CRGCQ0805F1M0?qs=sGAEpiMZZMvdGkrng054t7z4BkURc4LzLxQzcrvfNJqDrwtoq%252BuCPA%3D%3D"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9606,7 +9400,7 @@
 			)
 		)
 		(property "unit x1" "0.10"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9617,7 +9411,7 @@
 			)
 		)
 		(property "unit x10" "0.028"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9628,7 +9422,7 @@
 			)
 		)
 		(property "unit x100" "0.024"
-			(at 81.28 125.73 0)
+			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2127,6 +2127,321 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "__local_symbols:PAM8904QJER"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3171,6 +3486,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+VDC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+VDC"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+VDC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+VDC_0_1"
+				(polyline
+					(pts
+						(xy -1.143 3.175) (xy 1.143 3.175)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 3.175)
+					(radius 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.032) (xy 0 4.318)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+VDC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -3287,9 +3752,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "link to example panel mount LED to connect\nManufacturer: MIVAR\nPN: PM3AD "
+	(text "link to useable panel mount LED\nManufacturer: MIVAR\nPN: PM3AD "
 		(exclude_from_sim no)
-		(at 34.544 123.444 0)
+		(at 34.544 120.904 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3300,15 +3765,29 @@
 		)
 		(uuid "0e0e9eda-e3c6-496b-a0a0-b0dad4c3fe06")
 	)
-	(text "~3V @ 20mA"
+	(text "remote/local switch detect, and \nfeed back for boost converter "
 		(exclude_from_sim no)
-		(at 77.216 94.234 0)
+		(at 140.462 109.728 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify top)
 		)
-		(uuid "bf2480f9-efd4-4fd0-a17b-2b4b848ff168")
+		(uuid "26050bd6-d930-4a2c-865c-4e4ea1ed397c")
+	)
+	(text "link to useable panel mount switch \nManufacturer: same sky\nPN: PB3-A-GR-D-67"
+		(exclude_from_sim no)
+		(at 82.804 120.904 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left)
+			(href "https://www.mouser.com/en/ProductDetail/Same-Sky/PB3-A-GR-D-67?qs=sGAEpiMZZMtFyPk3yBMYYGWCgxKgC2tqEVLs1HJVen4%3D")
+		)
+		(uuid "c8010504-e16d-4fac-87d2-9b14f15fdc82")
 	)
 	(text_box "front panel enable/disable SW(remote) control"
 		(exclude_from_sim no)
@@ -3350,10 +3829,30 @@
 		)
 		(uuid "119f35a5-700c-4df5-9014-761a4bdf2d28")
 	)
-	(text_box "enable/disabel software control switch + LED\n- connect switch and led in series across this connector\n- open connection to disable SW control"
+	(text_box "heirarchical sheet bus connections"
 		(exclude_from_sim no)
-		(at 31.75 76.2 0)
-		(size 95.25 53.34)
+		(at 232.41 143.51 0)
+		(size 44.45 19.05)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5135efdd-488f-4521-8899-e2a24db0e0db")
+	)
+	(text_box "enable/disabel software control switch + LED\n- connect switch and led in series across this connector,\n	wire such that LED is connected across J501 when in\n	REMOTE (software controlled) mode.\n- ~3.9v 26mA out max, software programmable current\n- boost converter abomination as gate driver - farming\n	- prime (hold high) then pulse to boost. see time constants of RCs in circuit for timing\n	- holding low sets output current to <1mA witin 25mS, and 0A within 60mS \n	- LTSpice model in project directory, \"budget fet driver linear region.adc\"\n	- Vboost controlled by pulse period & pulse-group frequency"
+		(exclude_from_sim no)
+		(at 31.75 35.56 0)
+		(size 125.73 91.44)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -3371,6 +3870,12 @@
 		(uuid "80a3b7e3-5e85-4bf0-8890-8c1971267139")
 	)
 	(junction
+		(at 78.74 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22b23f8e-21cb-428b-ab47-25b8b3e7efd8")
+	)
+	(junction
 		(at 184.15 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3383,10 +3888,10 @@
 		(uuid "690aff41-8c65-4865-915b-6183302f93c5")
 	)
 	(junction
-		(at 93.98 107.95)
+		(at 60.96 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "993c8b03-7e3f-4ac1-8c76-2d377249ddb1")
+		(uuid "7f204436-a4ec-4cf0-809f-1b78abb77ef8")
 	)
 	(junction
 		(at 238.76 132.08)
@@ -3395,10 +3900,22 @@
 		(uuid "9f69082b-5db3-4468-90ad-08295fafbf3b")
 	)
 	(junction
+		(at 123.19 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b776e758-bfc8-43c7-9647-b32b48d502c4")
+	)
+	(junction
 		(at 199.39 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c239715a-9010-43b7-b8f5-ab43b7f9d3db")
+	)
+	(junction
+		(at 78.74 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2bff35d-a1fe-44a4-adac-9469dd5b9bca")
 	)
 	(junction
 		(at 222.25 36.83)
@@ -3485,32 +4002,22 @@
 		(uuid "f976d7fb-31c6-489e-8259-172905b5f801")
 	)
 	(bus_entry
-		(at 248.92 40.64)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1183251c-1e9b-449f-b810-c593b38e991b")
-	)
-	(bus_entry
 		(at 248.92 43.18)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "175ed45d-ae09-4024-8c94-7f2f129c4dee")
+		(uuid "d357844e-91ac-4378-9073-60c05039dec7")
 	)
-	(wire
-		(pts
-			(xy 52.07 107.95) (xy 57.15 107.95)
-		)
+	(bus_entry
+		(at 248.92 40.64)
+		(size -2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "031f356f-b8c7-40d8-b56b-e101d8826448")
+		(uuid "f4878a49-e12b-4718-9550-e53cae09b3b9")
 	)
 	(wire
 		(pts
@@ -3561,6 +4068,16 @@
 			(type default)
 		)
 		(uuid "17ce5c18-abc8-4548-85d1-092feaaaedbb")
+	)
+	(wire
+		(pts
+			(xy 78.74 82.55) (xy 78.74 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1803c88a-6193-4c21-a5c4-2b668db21b31")
 	)
 	(bus
 		(pts
@@ -3622,6 +4139,16 @@
 		)
 		(uuid "2f1c7ba8-8542-4046-bfa3-c1a84064131c")
 	)
+	(polyline
+		(pts
+			(xy 128.27 95.25) (xy 138.43 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31588642-b6d3-4927-a5f9-09539a859101")
+	)
 	(wire
 		(pts
 			(xy 199.39 48.26) (xy 184.15 48.26)
@@ -3634,6 +4161,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 97.79) (xy 78.74 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3546bc16-5b61-441e-b0ac-bc5e0e0e106a")
+	)
+	(wire
+		(pts
 			(xy 199.39 48.26) (xy 199.39 49.53)
 		)
 		(stroke
@@ -3641,16 +4178,6 @@
 			(type default)
 		)
 		(uuid "35edd2a6-67c0-41f0-ace1-804033093886")
-	)
-	(wire
-		(pts
-			(xy 93.98 100.33) (xy 93.98 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38836e49-5e6f-4763-a75d-705059d59c64")
 	)
 	(wire
 		(pts
@@ -3754,16 +4281,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 107.95) (xy 85.09 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fa50dc9-c19c-4509-9d35-599007f8fc05")
-	)
-	(wire
-		(pts
 			(xy 184.15 123.19) (xy 184.15 119.38)
 		)
 		(stroke
@@ -3771,6 +4288,16 @@
 			(type default)
 		)
 		(uuid "6c51d58e-4bc1-423d-b14e-7329483a7fbb")
+	)
+	(wire
+		(pts
+			(xy 60.96 97.79) (xy 60.96 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72a91914-90e1-426c-a7a8-e6332984a312")
 	)
 	(wire
 		(pts
@@ -3804,17 +4331,17 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 110.49) (xy 71.12 107.95)
+			(xy 78.74 90.17) (xy 78.74 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7e383b91-d04c-4a3b-a020-e00f389cad8c")
+		(uuid "7f29f58e-6ab2-44c4-9ded-c21003f2c078")
 	)
 	(wire
 		(pts
-			(xy 49.53 97.79) (xy 52.07 97.79)
+			(xy 53.34 74.93) (xy 73.66 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3824,13 +4351,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 105.41) (xy 57.15 107.95)
+			(xy 66.04 85.09) (xy 78.74 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "810e8e7d-5824-4bd9-ada2-35a72e03f41c")
+		(uuid "821e8fa7-cf3a-49d3-807a-291cd835b3e8")
 	)
 	(wire
 		(pts
@@ -3841,6 +4368,16 @@
 			(type default)
 		)
 		(uuid "88600a40-334d-4f01-ae0b-9853fbd6e7e6")
+	)
+	(wire
+		(pts
+			(xy 60.96 97.79) (xy 67.31 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae52f4a-ecfd-4398-a778-bac1b2e3f905")
 	)
 	(wire
 		(pts
@@ -3864,6 +4401,26 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 97.79) (xy 123.19 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93444b01-edcc-49a0-bcef-1137fff20e23")
+	)
+	(wire
+		(pts
+			(xy 123.19 91.44) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96642810-2f80-40fe-8375-bbf929e070c4")
+	)
+	(wire
+		(pts
 			(xy 257.81 82.55) (xy 256.54 82.55)
 		)
 		(stroke
@@ -3871,16 +4428,6 @@
 			(type default)
 		)
 		(uuid "97c35079-1093-4098-b066-cd73fab4fa69")
-	)
-	(wire
-		(pts
-			(xy 93.98 100.33) (xy 95.25 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97ee1f97-f72e-4c5c-bbc0-5e4d5a47d79e")
 	)
 	(wire
 		(pts
@@ -3962,6 +4509,16 @@
 		)
 		(uuid "b4a95057-59f2-4f6e-aebd-822b0d77db7c")
 	)
+	(wire
+		(pts
+			(xy 72.39 97.79) (xy 78.74 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdcc7d4f-4886-4ea8-be29-e13f2d58c6f8")
+	)
 	(bus
 		(pts
 			(xy 248.92 40.64) (xy 248.92 43.18)
@@ -3971,16 +4528,6 @@
 			(type default)
 		)
 		(uuid "bf92797c-042e-4a30-b800-db8700ab627f")
-	)
-	(wire
-		(pts
-			(xy 93.98 107.95) (xy 97.79 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c06aa306-7e31-481a-8ebd-1e8e7cd15303")
 	)
 	(wire
 		(pts
@@ -3994,13 +4541,13 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 107.95) (xy 93.98 107.95)
+			(xy 83.82 74.93) (xy 125.73 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2ac4167-9aca-4247-a8c8-dfb95bfc6a14")
+		(uuid "c40e96c9-be30-4376-a6e0-cd62af8b62fb")
 	)
 	(wire
 		(pts
@@ -4011,16 +4558,6 @@
 			(type default)
 		)
 		(uuid "c4fb3b11-2366-4c43-b9a3-c27a780b56a5")
-	)
-	(wire
-		(pts
-			(xy 71.12 107.95) (xy 72.39 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c58bebdb-aab2-47d7-a470-c0a218d6ea42")
 	)
 	(wire
 		(pts
@@ -4074,13 +4611,13 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 97.79) (xy 95.25 97.79)
+			(xy 123.19 77.47) (xy 125.73 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d30c3cb5-e53f-44a2-80f1-21f93ff4f9a8")
+		(uuid "d11bec47-a4cf-4a58-ac65-b33e316ef33d")
 	)
 	(wire
 		(pts
@@ -4091,6 +4628,26 @@
 			(type default)
 		)
 		(uuid "d570fcda-5c9a-4d7e-ab01-34e83e13a6a4")
+	)
+	(wire
+		(pts
+			(xy 60.96 92.71) (xy 60.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d745d1dd-6258-4510-bf18-b2d29ded95ac")
+	)
+	(wire
+		(pts
+			(xy 123.19 90.17) (xy 123.19 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1318f9a-6d36-4514-abfc-1d1cd4fec0b0")
 	)
 	(wire
 		(pts
@@ -4134,13 +4691,13 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 107.95) (xy 78.74 107.95)
+			(xy 78.74 97.79) (xy 78.74 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3ae33a3-328e-4943-a54d-e3b878a8321f")
+		(uuid "f02d2456-47b7-4bb8-a0d2-f2e5d46e2815")
 	)
 	(wire
 		(pts
@@ -4174,6 +4731,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 80.01) (xy 123.19 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa516337-9d17-46a6-8a3e-c5eeaa95f3a7")
+	)
+	(wire
+		(pts
 			(xy 199.39 55.88) (xy 209.55 55.88)
 		)
 		(stroke
@@ -4191,6 +4758,16 @@
 			(justify left)
 		)
 		(uuid "04efa377-7739-47a5-b461-adcc08131938")
+	)
+	(label "UART0{UART}"
+		(at 255.27 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f680a8c-bd74-4c23-8e7e-799ea0ea7a3f")
 	)
 	(label "CN1"
 		(at 114.3 160.02 180)
@@ -4302,6 +4879,16 @@
 		)
 		(uuid "802530d2-d630-4926-baf2-3e0be56c68ca")
 	)
+	(label "UART0.TX"
+		(at 246.38 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8504ff39-73d1-4b56-b512-40aa3083667c")
+	)
 	(label "USB_VBUS"
 		(at 205.74 116.84 180)
 		(effects
@@ -4321,16 +4908,6 @@
 			(justify left)
 		)
 		(uuid "b1103b7e-70cf-467d-b36c-e031023e31ae")
-	)
-	(label "TX"
-		(at 246.38 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b81d0242-ae7b-4f6a-bb99-5c8f60df83dd")
 	)
 	(label "USB_D+"
 		(at 209.55 76.2 180)
@@ -4352,15 +4929,15 @@
 		)
 		(uuid "d4412dde-ace4-4894-8259-b5a965c6cb73")
 	)
-	(label "RX"
-		(at 246.38 43.18 180)
+	(label "V_{boost}"
+		(at 77.47 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "d52a40bf-cbf8-4607-ab84-4fb3c1516076")
+		(uuid "e4cfa9e7-2ccd-4756-85ac-fcf8a04a30f7")
 	)
 	(label "USB_D-"
 		(at 209.55 73.66 180)
@@ -4392,6 +4969,16 @@
 		)
 		(uuid "ee2a6acc-7c88-4a11-a1bf-5006b646de84")
 	)
+	(label "UART0.RX"
+		(at 246.38 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9e4113c-04b6-48cd-a58a-b109a45e5743")
+	)
 	(hierarchical_label "BUZZER_PWM"
 		(shape input)
 		(at 54.61 166.37 180)
@@ -4403,16 +4990,16 @@
 		)
 		(uuid "073e5ebd-4bc2-49fa-97fe-7ebcee3f402d")
 	)
-	(hierarchical_label "BUZZER_MODE_SEL1"
-		(shape input)
-		(at 54.61 161.29 180)
+	(hierarchical_label "USB_UART"
+		(shape bidirectional)
+		(at 255.27 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "2e93b0a4-ff5f-47fb-ba48-ea416de85f2a")
+		(uuid "15088e0e-39ba-4c1e-82b1-86eb06278101")
 	)
 	(hierarchical_label "USB_RESET"
 		(shape input)
@@ -4425,20 +5012,9 @@
 		)
 		(uuid "347a0ceb-c1e9-4174-a323-99e4399aee5a")
 	)
-	(hierarchical_label "BUZZER_MODE_SEL2"
-		(shape input)
-		(at 54.61 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7fb5ca28-c864-4995-9b02-a3859e9c2b9f")
-	)
 	(hierarchical_label "ENABLE_SW_CTRL"
 		(shape output)
-		(at 97.79 107.95 0)
+		(at 127 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4449,12 +5025,12 @@
 	)
 	(hierarchical_label "REMOTE_LED"
 		(shape input)
-		(at 52.07 107.95 180)
+		(at 88.9 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "dd8cb283-3ec8-4d5e-80c1-c786dcbadabb")
 	)
@@ -4543,6 +5119,85 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "#PWR0521")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+VDC")
+		(at 53.34 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05f9b060-a9c9-432f-9d6e-fbecf201fa25")
+		(property "Reference" "#PWR0501"
+			(at 55.88 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDC"
+			(at 46.99 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+VDC\""
+			(at 53.34 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "948fa6bf-3456-43f2-92fa-62ce4783543c")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "#PWR0501")
 					(unit 1)
 				)
 			)
@@ -4658,6 +5313,85 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "C503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15cd0769-6d90-4f1e-a700-ab04614d43af")
+		(property "Reference" "#PWR0506"
+			(at 48.26 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 163.8299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 54.61 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c850d3ff-f60e-49c4-9309-44b2baabc15f")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "#PWR0506")
 					(unit 1)
 				)
 			)
@@ -4832,207 +5566,6 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "U501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 81.28 107.95 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1d8ce942-ab69-4285-9b8b-7ed659a74638")
-		(property "Reference" "R503"
-			(at 81.28 103.124 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9"
-			(at 81.28 105.156 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser" "https://www.mouser.com/ProductDetail/Vishay/CRCW080549R9FKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGudG63Yk9YxfA%3D"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "specs" "49.9 ohm, 250mW, 1% , 150V, 100ppm"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x10" "0.026"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x1" "0.1"
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "note" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser " ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unir x1" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unirt x10" ""
-			(at 81.28 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8f66558b-1c01-4ab5-b74f-e98a5fa5681d")
-		)
-		(pin "1"
-			(uuid "85ba64cc-4409-4a50-a3f5-2f4933da72f8")
-		)
-		(instances
-			(project "PC745X1A replacement"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
-					(reference "R503")
 					(unit 1)
 				)
 			)
@@ -5224,6 +5757,85 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
+		(at 54.61 161.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25c5e3e6-c8df-4b86-9bcd-5460672e1b71")
+		(property "Reference" "#PWR0522"
+			(at 58.42 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 50.8 161.2899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 54.61 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6642ad06-610b-4545-81ec-162e9b4f164d")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "#PWR0522")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
 		(at 67.31 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -5295,6 +5907,326 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "#PWR0505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 123.19 87.63 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2de73835-e16d-4041-8592-34a901b51f93")
+		(property "Reference" "R501"
+			(at 118.618 86.614 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 118.618 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/ProductDetail/Vishay/CRCW080549R9FKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGudG63Yk9YxfA%3D"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "specs" "49.9 ohm, 250mW, 1% , 150V, 100ppm"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.026"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.1"
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "note" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser " ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unir x1" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unirt x10" ""
+			(at 123.19 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "95b8f04c-c0d9-4ca8-8391-6f16dabb3174")
+		)
+		(pin "1"
+			(uuid "ad79f786-d024-4d6c-a172-cdfa5db6f120")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "R501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 78.74 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fa37f13-cb90-4af4-b172-4ebd5d2a62df")
+		(property "Reference" "Q502"
+			(at 78.74 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 78.74 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 80.645 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 78.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/en/ProductDetail/Nexperia/2N7002NXAKR?qs=%252B6g0mu59x7JoAsZYPFXqhw%3D%3D"
+			(at 78.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.14"
+			(at 78.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.061"
+			(at 78.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f07b0d79-5633-483c-b6ee-0f3e38609b5c")
+		)
+		(pin "1"
+			(uuid "4759bafe-e950-48cf-994c-493fd5e0c4cc")
+		)
+		(pin "3"
+			(uuid "fe526855-6075-439f-96a8-6573dcf70101")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "Q502")
 					(unit 1)
 				)
 			)
@@ -5614,6 +6546,207 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 123.19 82.55 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "544b7012-aabd-4ff8-b89a-9598a75c94b9")
+		(property "Reference" "R503"
+			(at 118.618 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 118.618 83.566 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/ProductDetail/Vishay/CRCW080549R9FKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGudG63Yk9YxfA%3D"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "specs" "49.9 ohm, 250mW, 1% , 150V, 100ppm"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.026"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.1"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "note" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser " ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unir x1" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unirt x10" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6b9a98fe-ecde-4ef9-908e-ad2da6121855")
+		)
+		(pin "1"
+			(uuid "c942afa7-e742-40c4-b346-62ba7199f609")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "R503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Buzzer")
 		(at 93.98 181.61 0)
 		(unit 1)
@@ -5920,9 +7053,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 74.93 107.95 90)
-		(mirror x)
+		(lib_id "Device:C_Small")
+		(at 78.74 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5930,29 +7062,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "60796567-34ea-4ee7-b5ff-2a456bdc6a02")
-		(property "Reference" "R502"
-			(at 74.93 103.124 90)
+		(fields_autoplaced yes)
+		(uuid "5fd4b9ee-3ba2-4b00-a59f-2879e4ec3ad2")
+		(property "Reference" "C507"
+			(at 81.28 86.3662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "49.9"
-			(at 74.93 105.156 90)
+		(property "Value" "100n"
+			(at 81.28 88.9062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 74.93 107.95 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 78.74 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5963,7 +7098,120 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 107.95 0)
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF, 10%, 50Vdc, 10.5MHz"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/885012206095?qs=sGAEpiMZZMsh%252B1woXyUXj4jKQI6sNRw6sZlhqizjQjw%3D"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.031"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.10"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37987065-2cb2-4de1-983c-171b37965da8")
+		)
+		(pin "2"
+			(uuid "908ad285-bb68-4a17-a5bf-ddce0910cbd4")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "C507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 123.19 95.25 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60796567-34ea-4ee7-b5ff-2a456bdc6a02")
+		(property "Reference" "R502"
+			(at 118.618 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 118.618 96.266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 123.19 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5974,7 +7222,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5985,7 +7233,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5996,7 +7244,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6007,7 +7255,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/ProductDetail/Vishay/CRCW080549R9FKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGudG63Yk9YxfA%3D"
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6018,7 +7266,7 @@
 			)
 		)
 		(property "specs" "49.9 ohm, 250mW, 1% , 150V, 100ppm"
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6029,7 +7277,7 @@
 			)
 		)
 		(property "unit x10" "0.026"
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6040,7 +7288,7 @@
 			)
 		)
 		(property "unit x1" "0.1"
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +7299,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +7310,7 @@
 			)
 		)
 		(property "note" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +7321,7 @@
 			)
 		)
 		(property "mouser " ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6084,7 +7332,7 @@
 			)
 		)
 		(property "unir x1" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +7343,7 @@
 			)
 		)
 		(property "unirt x10" ""
-			(at 74.93 107.95 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6685,6 +7933,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 123.19 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7780a3c8-1a73-4888-abf0-4e5020230d95")
+		(property "Reference" "#PWR0502"
+			(at 123.19 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34e775f7-b833-4402-a97c-005b884e2b5e")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "#PWR0502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 238.76 132.08 90)
 		(unit 1)
 		(body_style 1)
@@ -7033,8 +8359,123 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 60.96 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ea35386-7676-4e66-b82c-cf459ef1c953")
+		(property "Reference" "C508"
+			(at 63.5 101.6062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 63.5 104.1462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF, 10%, 50Vdc, 10.5MHz"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/885012206095?qs=sGAEpiMZZMsh%252B1woXyUXj4jKQI6sNRw6sZlhqizjQjw%3D"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.031"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.10"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b40a905-d4ac-4284-a28c-fbc01703eb81")
+		)
+		(pin "2"
+			(uuid "671d36dc-be50-4f19-9937-1246c4038a8e")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "C508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:MMBT5550L")
-		(at 57.15 100.33 90)
+		(at 60.96 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7044,7 +8485,7 @@
 		(dnp no)
 		(uuid "8ed3e947-19b3-4c15-abd1-39570fdffd8e")
 		(property "Reference" "Q501"
-			(at 57.15 91.694 90)
+			(at 60.96 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7054,7 +8495,7 @@
 			)
 		)
 		(property "Value" "MMBT5550L"
-			(at 57.15 94.234 90)
+			(at 60.96 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7064,7 +8505,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 59.055 95.25 0)
+			(at 62.865 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7077,7 +8518,7 @@
 			)
 		)
 		(property "Datasheet" "www.onsemi.com/pub/Collateral/MMBT5550LT1-D.PDF"
-			(at 57.15 100.33 0)
+			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7089,7 +8530,7 @@
 			)
 		)
 		(property "Description" "0.6A Ic, 140V Vce, NPN Transistor, SOT-23"
-			(at 57.15 100.33 0)
+			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7100,7 +8541,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/ProductDetail/onsemi/MMBT5550LT1G?qs=R2UZ7gjkEjKW3fmkaqXxTw%3D%3D"
-			(at 57.15 100.33 0)
+			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,7 +8552,7 @@
 			)
 		)
 		(property "unit x10" "0.087"
-			(at 57.15 100.33 0)
+			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7122,7 +8563,7 @@
 			)
 		)
 		(property "unit x1" "0.14"
-			(at 57.15 100.33 0)
+			(at 60.96 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,7 +8574,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,7 +8585,7 @@
 			)
 		)
 		(property "note" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7155,7 +8596,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +8607,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,7 +8618,7 @@
 			)
 		)
 		(property "unir x1" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,7 +8629,7 @@
 			)
 		)
 		(property "unirt x10" ""
-			(at 57.15 100.33 90)
+			(at 60.96 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,6 +8731,154 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "#PWR0508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 78.74 93.98 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "920bfde8-b938-4cb2-8961-96ce117d9c1b")
+		(property "Reference" "R504"
+			(at 81.534 92.964 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "750"
+			(at 81.534 95.504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/ProductDetail/SEI-Stackpole/RNCP0805FTD750R?qs=sGAEpiMZZMvdGkrng054tyMPH50YnZ959vlpOMTL6aa89yaL2EFqmA%3D%3D"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "specs" "750R, 250mW, 1%, anti-sulf, 100ppm,200V, -55C, +155C"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.1"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.012"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unir x1" ""
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unirt x10" ""
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "089e14ed-704d-406d-8887-5050c55c2478")
+		)
+		(pin "1"
+			(uuid "52feaeb3-aa31-4e95-8016-d10dcb608496")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "R504")
 					(unit 1)
 				)
 			)
@@ -7484,6 +9073,84 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "#PWR0515")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fd882b0-1dd3-4d10-a2ba-0d9214b0ce98")
+		(property "Reference" "#PWR0524"
+			(at 60.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4506ec1e-2754-4437-a039-c972b0a8554a")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "#PWR0524")
 					(unit 1)
 				)
 			)
@@ -7957,9 +9624,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 100.33 100.33 0)
-		(mirror x)
+		(lib_id "Device:R_Small_US")
+		(at 69.85 97.79 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7967,9 +9633,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d1ffbea1-98e7-4a34-b738-790c9f8bc50b")
-		(property "Reference" "J501"
-			(at 100.33 90.932 0)
+		(fields_autoplaced yes)
+		(uuid "c75d3128-7457-4677-a802-c2205f570476")
+		(property "Reference" "R509"
+			(at 69.85 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7978,8 +9645,8 @@
 				)
 			)
 		)
-		(property "Value" "REMOTE CTRL"
-			(at 100.33 93.472 0)
+		(property "Value" "5.1k"
+			(at 69.85 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7988,8 +9655,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal"
-			(at 100.33 100.33 0)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 69.85 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +9667,120 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 100.33 0)
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.1k, 1%, 100ppm, 125mW, 150V, -55C, 155C"
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/en/ProductDetail/Bourns/CR0805-FX-5101ELF?qs=sGAEpiMZZMvdGkrng054t%252BRNGJdg958RnS1Om0M5laI%3D"
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.10"
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.028"
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c202fa0b-4bbc-4aec-a8b8-c48ed528da95")
+		)
+		(pin "1"
+			(uuid "0e2c53fc-65a0-4106-8c57-b2d8e3d94996")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
+					(reference "R509")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 130.81 77.47 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1ffbea1-98e7-4a34-b738-790c9f8bc50b")
+		(property "Reference" "J501"
+			(at 130.81 68.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "REMOTE CTRL"
+			(at 130.81 70.612 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal"
+			(at 130.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8011,7 +9791,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 100.33 100.33 0)
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8022,7 +9802,7 @@
 			)
 		)
 		(property "mouser" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1935161?qs=W3wJikR1%252BS6eKzfFl8Rbew%3D%3D"
-			(at 100.33 100.33 0)
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,7 +9813,7 @@
 			)
 		)
 		(property "unit x1" "0.53"
-			(at 100.33 100.33 0)
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8053,207 +9833,6 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "J501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 87.63 107.95 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7ad90b1-d43d-4f9c-8f3c-10b6ed33d5aa")
-		(property "Reference" "R504"
-			(at 87.63 103.124 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9"
-			(at 87.63 105.156 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser" "https://www.mouser.com/ProductDetail/Vishay/CRCW080549R9FKEA?qs=sGAEpiMZZMvdGkrng054txEw7b1YnvGudG63Yk9YxfA%3D"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "specs" "49.9 ohm, 250mW, 1% , 150V, 100ppm"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x10" "0.026"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unit x1" "0.1"
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "note" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mouser " ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unir x1" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "unirt x10" ""
-			(at 87.63 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9d1cef4c-cca3-436f-a171-46fef750ba15")
-		)
-		(pin "1"
-			(uuid "ff8c537e-4650-48ed-b1e3-96f03d59a949")
-		)
-		(instances
-			(project "PC745X1A replacement"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
-					(reference "R504")
 					(unit 1)
 				)
 			)
@@ -8453,8 +10032,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 71.12 110.49 0)
+		(lib_id "power:+3V3")
+		(at 55.88 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8463,9 +10042,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dfb9714c-e9a3-40b3-824a-2b608776b38c")
-		(property "Reference" "#PWR0502"
-			(at 71.12 116.84 0)
+		(uuid "e0c4d631-00d2-4644-85ce-4efbfa802330")
+		(property "Reference" "#PWR0523"
+			(at 59.69 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8475,18 +10054,19 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 71.12 115.57 0)
+		(property "Value" "+3V3"
+			(at 52.07 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 110.49 0)
+			(at 55.88 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8497,7 +10077,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 110.49 0)
+			(at 55.88 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,8 +10087,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 110.49 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 55.88 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8519,12 +10099,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f6a2666f-790f-4592-9c00-2c1dbeb2b894")
+			(uuid "337ac5b0-1d21-44c5-b1d7-10f42ab81206")
 		)
 		(instances
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
-					(reference "#PWR0502")
+					(reference "#PWR0523")
 					(unit 1)
 				)
 			)
@@ -8796,85 +10376,6 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
 					(reference "#PWR0519")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 49.53 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "faf64085-a8c9-477c-9be2-cc5fe169e230")
-		(property "Reference" "#PWR0501"
-			(at 53.34 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 45.72 97.7899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a1b380c-5f44-4edc-b5e8-8eb55381bac1")
-		)
-		(instances
-			(project "PC745X1A replacement"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/2c68c959-78d8-4e84-8b5f-f3f230fe4f1c"
-					(reference "#PWR0501")
 					(unit 1)
 				)
 			)
