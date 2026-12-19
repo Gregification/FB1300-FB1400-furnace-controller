@@ -4213,6 +4213,18 @@
 		(uuid "cbc0a21c-77a1-4f08-a1b3-3000a331cf35")
 	)
 	(junction
+		(at 125.73 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfdee90f-65c4-44e0-8e9e-ab6f6d5a06b4")
+	)
+	(junction
+		(at 125.73 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9f6a498-226e-4f08-a16c-626d749f219d")
+	)
+	(junction
 		(at 162.56 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4648,6 +4660,16 @@
 			(type default)
 		)
 		(uuid "44e20982-9851-4dbd-84b0-4e75734beef4")
+	)
+	(wire
+		(pts
+			(xy 125.73 39.37) (xy 137.16 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48718020-70db-4338-bd7f-b1895dbbd932")
 	)
 	(wire
 		(pts
@@ -5598,6 +5620,16 @@
 			(type default)
 		)
 		(uuid "fbd55479-2c50-4f66-a635-c3dc6623f340")
+	)
+	(wire
+		(pts
+			(xy 125.73 44.45) (xy 137.16 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe409c94-127d-4f7e-ae1b-e1d4c4962656")
 	)
 	(wire
 		(pts
@@ -10312,6 +10344,121 @@
 			(project "PC745X1A replacement"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/f1bb6bcc-a596-42d7-896b-0536f3d684c2"
 					(reference "C310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "C_Small_2")
+		(lib_id "Device:C_Small")
+		(at 137.16 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5e88bae-1eda-40b3-8260-15c4be8822eb")
+		(property "Reference" "C317"
+			(at 139.7 40.6462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470n"
+			(at 139.7 43.1862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL31B224KBFNNNF?qs=sGAEpiMZZMsh%252B1woXyUXj7iNKXiFkBmw7C%252BUlKpuDJ8%3D"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470nF, 50VDC, 10%, 14MHz, -55C, +85C"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM155R61H474KE11D?qs=lEfY3O89AqmG1VXF1QdSCQ%3D%3D"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x1" "0.10"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "unit x10" "0.052"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c919e87-de7a-4f31-b162-9156fee4cfdb")
+		)
+		(pin "1"
+			(uuid "e4048d40-b164-47e8-be15-2fc811e7cb20")
+		)
+		(instances
+			(project "PC745X1A replacement"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/f1bb6bcc-a596-42d7-896b-0536f3d684c2"
+					(reference "C317")
 					(unit 1)
 				)
 			)
