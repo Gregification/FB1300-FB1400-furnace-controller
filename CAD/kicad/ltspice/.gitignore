@@ -1,0 +1,8 @@
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+*.imp
+*.mout
+*.fail

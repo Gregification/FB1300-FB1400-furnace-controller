@@ -1,0 +1,29 @@
+# Build outputs (or custom build configuration folders)
+Debug/
+Release/
+*.out
+*.hex
+*.bin
+*.map
+*.obj
+*.o
+*.d
+*.pp
+*.lst
+*.asm
+*.lib
+*.a
+*.elf
+
+# CCS & Eclipse workspace / local IDE metadata
+.metadata/
+.launches/
+.settings/
+.config/
+.xdchelp
+.jxbrowser.userdata/
+dvt/
+RemoteSystemsTempFiles/
+
+# SysConfig generated files (optional: remove if you prefer committing generated code)
+syscfg/
