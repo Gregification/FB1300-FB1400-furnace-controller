@@ -8,7 +8,7 @@
 #include "string.hpp"
 #include "stdint.h"
 
-buffersize_t ALT::srtCpy(char * to, buffersize_t maxLen, char const * from) {
+buffersize_t ALT::strCpy(char * to, buffersize_t maxLen, char const * from) {
     buffersize_t i;
     for(i = 0; i < maxLen; i++){
         to[i] = from[i];

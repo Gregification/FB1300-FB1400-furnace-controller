@@ -9,36 +9,37 @@
 #define SRC_MASTERBOARD_HPP_
 
 #include "system.hpp"
-#include "Middleware/MCP33151/MCP33151.hpp"
 
 namespace Board {
     using namespace System;
 
     /**
-     * inits everything that is not a basic MCU peripheral or board dependent
+     * inits everything that System::init() dosent
+     *  things like ADC, opamp configs, regulators, etc.
+     *  System::init() is common code for MCU isolated things like internal clocks, SPI configs, etc.
      */
     void init();
 
-    /** Indicator LEDs */
-    namespace LED {
-        const GPIO::GPIO
-            indicators[]= {GPIO::PA0};
+    /** front panel stuff */
+    namespace HMI {
+
     }
 
     /** Ethernet interface */
     namespace Eth {
+        //w5500 lib from manufacturer: https://github.com/Wiznet/ioLibrary_Driver
+
         extern SPI::SPI & spi;
         const GPIO::GPIO
-            cs          = GPIO::PB10,
-            reset       = GPIO::PB6, // MCU -> W5500
-            irq         = GPIO::PA11; // W5500 -> MCU
+            cs          = GPIO::PA9,
+            reset       = GPIO::PA3; // MCU -> W5500
     }
 
-    /** is not a exhaustive test.
-     * Returns 0 on successful post.
-     */
-    uint32_t POST(char * error_msg, uint16_t max_msg_len);
+    struct __attribute__((__packed__)) OpConfig {
+        static const uint8_t VERSION = 0;
+        uint8_t version;
 
+    };
 }
 
 

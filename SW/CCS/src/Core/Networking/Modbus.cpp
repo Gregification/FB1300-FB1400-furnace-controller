@@ -25,7 +25,7 @@ bool Networking::Modbus::ProcessRequest(MBAPHeader const * rxheader, buffersize_
 
     // is user stupid
     if(rxlen < sizeof(MBAPHeader) + ntoh16(rxheader->len)) {
-        uart.nputs(ARRANDN("buffer too small" NEWLINE));
+//        uart.nputs(ARRANDN("buffer too small" NEWLINE));
         return false;
     }
 

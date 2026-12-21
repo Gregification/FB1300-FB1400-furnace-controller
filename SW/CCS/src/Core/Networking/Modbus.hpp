@@ -10,7 +10,7 @@
 
 #include <stdint.h>
 #include <stdbool.h>
-#include "Core/common.h"
+#include "Core/common.hpp"
 
 namespace Networking {
 

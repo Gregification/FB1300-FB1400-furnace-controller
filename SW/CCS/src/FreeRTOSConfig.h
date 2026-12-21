@@ -272,7 +272,7 @@ void vApplicationIdleHook(void);
  */
 #define configENABLE_ISR_STACK_INIT 0
 
-#define configTASK_NOTIFICATION_ARRAY_ENTRIES 5
+#define configTASK_NOTIFICATION_ARRAY_ENTRIES 1
 
 /*
  * Definitions that map the FreeRTOS port interrupt handlers to their CMSIS

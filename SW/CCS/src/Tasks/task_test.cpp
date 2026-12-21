@@ -13,7 +13,6 @@
 void Task::test(void*) {
 
     while(1) {
-        Board::LED::indicators[0].toggle();
         vTaskDelay(pdMS_TO_TICKS(1e3));
     }
 

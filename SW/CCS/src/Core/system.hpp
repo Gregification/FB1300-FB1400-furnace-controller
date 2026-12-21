@@ -29,14 +29,8 @@
  *      - "FDS" : family specific data sheet                 https://www.ti.com/lit/ug/slau846b/slau846b.pdf?ts=1749245238762&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FMSPM0G3507
  *      - "TDS" : chip specific technical data sheet         https://www.ti.com/lit/ds/symlink/mspm0g3507.pdf?ts=1749166832439&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FMSPM0G3507
  *
- *      - "BQ" : evaluation-board                            https://www.ti.com/tool/BQ76952EVM
- *      - "BQDS" : BQ data sheet                   https://www.ti.com/lit/ds/symlink/bq76952.pdf?ts=1751601724825&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ76952
- *      - "BQTRM" : BQ technical reference manual  https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf?ts=1751657887923&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ76952%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dapp-null-null-GPN_EN-cpc-pf-google-ww_en_cons%2526utm_content%253DBQ76952%2526ds_k%253DBQ76952+Datasheet%2526DCM%253Dyes%2526gad_source%253D1%2526gad_campaignid%253D1767856010%2526gbraid%253D0AAAAAC068F3kMVn5JB15cZNcLXZ2ysu0t%2526gclid%253DCj0KCQjw953DBhCyARIsANhIZoa8LrrvSAnWBtKYvyJsSyVJWRKfkSw7Zxzr4w8DOEBf7oJBMp3RtwcaAklgEALw_wcB%2526gclsrc%253Daw.ds
- *
  * - default clock is MFCLK : this is factory set to 4Mhz on the MSPM0G3507
- * - the comment style is what ever I feel like. no Doxygen, no JavaDoc, we ball
- * - hardware resources are coordinated across 'tasks' using mutex's, even if we decide that a
- *      specific peripheral will only ever be used by a specific 'task' still use resource locking.
+ * - the comment style is what ever convenient. no Doxygen, no JavaDoc, we ball. just relevant info near the function deceleration
  */
 
 #ifndef SRC_CORE_SYSTEM_HPP_
@@ -56,85 +50,35 @@
 
 /*--- meta ---------------------------------------------*/
 
-#define PROJECT_NAME            "Can Ethernet (CANE) junction"
-#define PROJECT_DESCRIPTION     "github.com/Gregification/BeeMS"
-#define PROJECT_VERSION         "0.1" // [project version].[hardware version].[software version]
+#define PROJECT_NAME            "FB1300 / FB1400 network controller board"
+#define PROJECT_DESCRIPTION     "github.com/Gregification/FB1300-FB1400-furnace-controller"
+#define PROJECT_VERSION         "0.1.1" // [project version].[hardware version].[software version]
 #define PROJECT_VERSION_N       001
 
 /*--- IC footprint -------------------------------------*/
 // when changing footprints update this manually then match the library using the project settings.
 // see UG.6.1/9
 
-//#define MSPM0G3519_PZ
-//#define MSPM0G3519_PN
-#define MSPM0G3519_PM
-//#define MSPM0G3519_PT
-//#define MSPM0G3519_RGZ
-//#define MSPM0G3519_RHB
-//#define MSPM0G3519_ZAW // no Q1 available.
-//#define MSPM0G3519_YCJ // no Q1 available. gets released ~july 2026
-
-
-/*--- shorthand ----------------------------------------*/
-
-#define BV(X) (1 << (X)) // bit value
-#define GB(N,V) ( ( (V) & (0xF << (4*(N))) ) >> ((N)*4) ) // get byte
-#define STRINGIFY(X) #X
-#define TOSTRING(X) STRINGIFY(X)
-
-/* if fails BMS will immediately trigger a shutdown */
-#define ASSERT_FATAL(X, STR)        if(!(X)) System::FailHard(STR " @assert:line" TOSTRING(__LINE__) "," __FILE__);
-
-/* OCCUPY macro defines a static const variable with a unique name per ID
-    If the same ID is used again in the same translation unit, it will cause redefinition error
-    IMPORTANT: this macro will only work with things in the same scope!
-    * physical pins will be in the "System" name space */
-#define OCCUPY(ID)                  constexpr int const __PROJECT_OCCUPY_##ID = 0;
+#define MSPM0G3507_DGS28        // aka VSSOP
 
 /*--- general configuration ----------------------------*/
 
 #define POWER_STARTUP_DELAY         16
 
-/* the System IRQ functions rely on notifications to sync with tasks, this is the specific index used as the notification
- * - the max index value is determined by the arbitrary value of "configTASK_NOTIFICATION_ARRAY_ENTRIES"
- * - index 0 is the default so avoid using that since it may get triggered by something else
- */
-#define TASK_NOTIFICATION_ARRAY_INDEX_FOR_SYSTEM_I2C_IRQ 1
-#define TASK_NOTIFICATION_ARRAY_INDEX_FOR_SYSTEM_SPI_IRQ 2
-#if configTASK_NOTIFICATION_ARRAY_ENTRIES < 2
-    #error "increase size of configTASK_NOTIFICATION_ARRAY_ENTRIES"
-#endif
-
 /*--- peripheral configuration -------------------------*/
 /* so many pin conflicts. TDS.6.2/10 */
 
-//#define PROJECT_ENABLE_UART0        // LP
-#define PROJECT_ENABLE_UART1
+#define PROJECT_ENABLE_UART0        // LP
+//#define PROJECT_ENABLE_UART1
 //#define PROJECT_ENABLE_UART2
 
 #define PROJECT_ENABLE_SPI0
-#define PROJECT_ENABLE_SPI1
+//#define PROJECT_ENABLE_SPI1
 
 //#define PROJECT_ENABLE_I2C0
 //#define PROJECT_ENABLE_I2C1
 
-#define PROJECT_ENABLE_MCAN0
-
-
-/*--- common peripheral pins ---------------------------*/
-// should match what ever's in the "Meta" excel sheet of the hardware folder for the board
-// this is redundant and should match whats in the board specific h file. its only used
-//      for sanity checking and one way to force a compiler error when adding new pins
-
-namespace System {
-    #ifdef PROJECT_ENABLE_I2C0
-    #error "should not be used"
-    #endif
-    #ifdef PROJECT_ENABLE_I2C1
-    #error "should not be used"
-    #endif
-}
-
+//#define PROJECT_ENABLE_MCAN0
 
 /*------------------------------------------------------*/
 
@@ -220,8 +164,13 @@ namespace System {
             bool getOutput() const { return port->DOUT31_0 & pin; }
         };
 
-        // pins. PA19 and PA20 reserved for SWD. too much hassle for mixed use
-        #ifdef MSPM0G3519_PZ
+        // pins. PA19 and PA20 reserved for SWD. too much hassle & risk for mixed use. there is a way to factory reset but its some special pin sequence. pain in bum even with good equipment
+        #ifdef MSPM0G3507_DGS28
+            extern const GPIO
+                PA0, PA1, PA2, PA3, PA4, PA5, PA6, // PA7, PA8
+                PA9, PA10, PA11, // PA12 , PA13
+                PA14, PA15, PA16, PA17, PA18, PA19, PA20, PA21, PA22, PA23, PA24, PA25, PA26, PA27;
+        #elif MSPM0G3519_PZ
             extern const GPIO
                 PA0, PA1, PA2, PA3, PA4, PA5, PA6, PA7, PA8, PA9, PA10, PA11, PA12, PA13, PA14, PA15,
                 PA16, PA17, PA18, PA19, PA20, PA21, PA22, PA23, PA24, PA25, PA26, PA27, PA28, PA29, PA30, PA31,
@@ -292,10 +241,13 @@ namespace System {
         };
     }
 
+    #ifdef PROJECT_ENABLE_I2C0 || PROJECT_ENABLE_I2C1
+    #error "I2C driver incomplete" // theres a sort-of working version for interfacing the BQ7xx chips but i forgor where i had that.
     namespace I2C {
 
 
         /** I2C peripheral controller interface
+         * - incompelte code. needs start and what not. will get around to updating this code if i never need it.
          * - master only device */
         struct I2C : Lockable {
 
@@ -317,6 +269,7 @@ namespace System {
             bool rx_blocking(uint8_t addr, void * data, buffersize_t size, TickType_t timeout);
         };
     }
+    #endif
 
     namespace CANFD {
         /**

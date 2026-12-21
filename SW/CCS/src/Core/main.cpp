@@ -34,8 +34,10 @@
 
 
 int main(){
+    // init MCU only peripherials (spi, uart, etc. things that arnt entirely board specific)
     System::init();
 
+    // print general program info
     System::UART::uart_ui.setBaudTarget(115200);
     System::UART::uart_ui.nputs(ARRANDN(CLICLEAR CLIRESET));
     System::UART::uart_ui.nputs(ARRANDN(PROJECT_NAME "   " PROJECT_VERSION NEWLINE "\t - " PROJECT_DESCRIPTION NEWLINE "\t - compiled " __DATE__ " , " __TIME__ NEWLINE));
@@ -43,29 +45,8 @@ int main(){
     System::UART::uart_ui.putu32h(System::mcuID);
     System::UART::uart_ui.nputs(ARRANDN(CLIRESET NEWLINE));
 
-
+    // init remaining peripherials that are board specific.
     Board::init();
-    {
-        char errorMsg[MAX_STR_ERROR_LEN] = "";
-        volatile uint32_t error = Board::POST(errorMsg, sizeof(errorMsg));
-        if(error) {
-            while(1) {
-                System::UART::uart_ui.nputs(ARRANDN(CLIRESET CLIERROR NEWLINE "POST ERROR #"));
-                System::UART::uart_ui.putu32h(error);
-                System::UART::uart_ui.nputs(ARRANDN(CLIRESET NEWLINE "\"\"\"" NEWLINE));
-                System::UART::uart_ui.nputs(errorMsg, sizeof(errorMsg));
-                System::UART::uart_ui.nputs(ARRANDN(CLIRESET NEWLINE "\"\"\"" NEWLINE));
-
-                for(auto & v : Board::LED::indicators) {
-                    DL_GPIO_togglePins(GPIOPINPUX(v));
-                }
-
-                delay_cycles(System::CLK::CPUCLK);
-            }
-        } else {
-            System::UART::uart_ui.nputs(ARRANDN(CLIRESET "POST: " CLIGOOD "OK" CLIRESET NEWLINE));
-        }
-    }
 
 
 //    WDT::init();
@@ -98,12 +79,12 @@ int main(){
 //            tskIDLE_PRIORITY, //configMAX_PRIORITIES,
 //            NULL);
 
-    xTaskCreate(Task::ethBridge,
-            "ethModbus_task",
-            MAX(1024, configMINIMAL_STACK_SIZE),
-            NULL,
-            tskIDLE_PRIORITY, //configMAX_PRIORITIES,
-            NULL);
+//    xTaskCreate(Task::ethBridge,
+//            "ethModbus_task",
+//            MAX(1024, configMINIMAL_STACK_SIZE),
+//            NULL,
+//            tskIDLE_PRIORITY, //configMAX_PRIORITIES,
+//            NULL);
 
 //    xTaskCreate(Task::sampler_packCurrent,
 //            "sampler_packCurrent",
@@ -123,7 +104,6 @@ int main(){
 
     taskDISABLE_INTERRUPTS();
     while(true) {
-        System::FailHard("reached end of main" NEWLINE);
         delay_cycles(20e6);
     }
 }

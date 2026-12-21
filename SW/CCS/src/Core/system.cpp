@@ -47,17 +47,13 @@ void System::init() {
     mcuID = DL_FactoryRegion_getTraceID();
 
     DL_GPIO_disablePower(GPIOA);
-    DL_GPIO_disablePower(GPIOB);
     DL_GPIO_reset(GPIOA);
-    DL_GPIO_reset(GPIOB);
     DL_GPIO_enablePower(GPIOA);
-    DL_GPIO_enablePower(GPIOB);
     delay_cycles(POWER_STARTUP_DELAY);
 
     #ifdef PROJECT_ENABLE_MCAN0
         // MCAN has to be enabled before the clocks are modified or the ram wont initialize
 
-        // pins for v: 2.2, 3.0
         DL_GPIO_initPeripheralOutputFunction(IOMUX_PINCM59, IOMUX_PINCM59_PF_CANFD0_CANTX); // CANTX, PA26
         DL_GPIO_initPeripheralInputFunction(IOMUX_PINCM60, IOMUX_PINCM60_PF_CANFD0_CANRX); // CANRX, PA27
 
@@ -73,7 +69,7 @@ void System::init() {
      *  2: 2.73
      *  3: 2.92
      */
-    DL_SYSCTL_setBORThreshold(DL_SYSCTL_BOR_THRESHOLD_LEVEL::DL_SYSCTL_BOR_THRESHOLD_LEVEL_2);
+    DL_SYSCTL_setBORThreshold(DL_SYSCTL_BOR_THRESHOLD_LEVEL::DL_SYSCTL_BOR_THRESHOLD_LEVEL_3);
 
     DL_SYSCTL_setFlashWaitState(DL_SYSCTL_FLASH_WAIT_STATE_2);
 
@@ -240,41 +236,41 @@ void System::init() {
     #ifdef PROJECT_ENABLE_SPI0
     {
         using namespace SPI;
-        // high speed SPI
+        // mid/high speed SPI
 
         DL_SPI_enablePower(spi0.reg);
         delay_cycles(POWER_STARTUP_DELAY);
 
         /*--- GPIO config ----------------*/
 
-        DL_GPIO_initPeripheralOutputFunctionFeatures(//    SCLK , PA12
-                IOMUX_PINCM34,
-                IOMUX_PINCM34_PF_SPI0_SCLK,
-                DL_GPIO_INVERSION::DL_GPIO_INVERSION_DISABLE,
-                DL_GPIO_RESISTOR::DL_GPIO_RESISTOR_NONE,
-                DL_GPIO_DRIVE_STRENGTH::DL_GPIO_DRIVE_STRENGTH_LOW,
-                DL_GPIO_HIZ::DL_GPIO_HIZ_DISABLE
-            );
-        DL_GPIO_initPeripheralInputFunctionFeatures(//      MISO , PA13
-                IOMUX_PINCM35,
-                IOMUX_PINCM35_PF_SPI0_POCI,
+        DL_GPIO_initPeripheralInputFunctionFeatures(//      MISO , PA4
+                IOMUX_PINCM9,
+                IOMUX_PINCM9_PF_SPI0_POCI,
                 DL_GPIO_INVERSION::DL_GPIO_INVERSION_DISABLE,
                 DL_GPIO_RESISTOR::DL_GPIO_RESISTOR_NONE,
                 DL_GPIO_HYSTERESIS::DL_GPIO_HYSTERESIS_DISABLE,
                 DL_GPIO_WAKEUP::DL_GPIO_WAKEUP_DISABLE
             );
-        DL_GPIO_initPeripheralOutputFunctionFeatures(//    MOSI, PA14
-                IOMUX_PINCM36,
-                IOMUX_PINCM36_PF_SPI0_PICO,
+        DL_GPIO_enableHiZ(IOMUX_PINCM9);
+        DL_GPIO_initPeripheralOutputFunctionFeatures(//    SCLK , PA6
+                IOMUX_PINCM11,
+                IOMUX_PINCM11_PF_SPI0_SCLK,
+                DL_GPIO_INVERSION::DL_GPIO_INVERSION_DISABLE,
+                DL_GPIO_RESISTOR::DL_GPIO_RESISTOR_NONE,
+                DL_GPIO_DRIVE_STRENGTH::DL_GPIO_DRIVE_STRENGTH_LOW,
+                DL_GPIO_HIZ::DL_GPIO_HIZ_DISABLE
+            );
+        DL_GPIO_initPeripheralOutputFunctionFeatures(//    MOSI, PA5
+                IOMUX_PINCM10,
+                IOMUX_PINCM10_PF_SPI0_PICO,
                 DL_GPIO_INVERSION::DL_GPIO_INVERSION_DISABLE,
                 DL_GPIO_RESISTOR::DL_GPIO_RESISTOR_PULL_UP,
                 DL_GPIO_DRIVE_STRENGTH::DL_GPIO_DRIVE_STRENGTH_LOW,
                 DL_GPIO_HIZ::DL_GPIO_HIZ_DISABLE
             );
-        DL_GPIO_enableHiZ(IOMUX_PINCM35);
-        DL_GPIO_enableOutput(GPIOPINPUX(GPIO::PA12));
-//        DL_GPIO_enableOutput(GPIOPINPUX(GPIO::PA13));
-        DL_GPIO_enableOutput(GPIOPINPUX(GPIO::PA14));
+        DL_GPIO_disableOutput(GPIOPINPUX(GPIO::PA4));
+        DL_GPIO_enableOutput(GPIOPINPUX(GPIO::PA5));
+        DL_GPIO_enableOutput(GPIOPINPUX(GPIO::PA6));
 
         /*--- SPI config -----------------*/
 
@@ -648,33 +644,6 @@ void System::UART::UART::partialInit() {
     DL_UART_enableFIFOs(reg); // not required but very useful
 }
 
-void System::FailHard(const char *str) {
-    // TODO: replace this code with one that kills all other tasks,
-    //      leave the UI task as the only one running for diagnostics.
-    //      somehow indicate its a fatal error
-    taskDISABLE_INTERRUPTS();
-
-    static uint32_t count = 0;
-
-    while(1) {
-        System::UART::uart_ui.nputs(ARRANDN(NEWLINE CLIERROR "fatal error "));
-        System::UART::uart_ui.putu32d(count);
-        System::UART::uart_ui.nputs(ARRANDN(" : " CLIRESET));
-        System::UART::uart_ui.nputs(str, MAX_STR_ERROR_LEN);
-
-        for(int i = 0; i < 6; i++){
-
-            delay_cycles(System::CLK::CPUCLK / 2);
-        }
-
-        delay_cycles(System::CLK::CPUCLK * 10);
-        count++;
-    }
-
-    // this will effectively stun lock the device and make the debugger throw a fit
-//    DL_SYSCTL_resetDevice(DL_SYSCTL_RESET_CAUSE_POR_SW_TRIGGERED);
-}
-
 buffersize_t System::UART::UART::nputs(const char *str, buffersize_t n) {
     buffersize_t i;
     for(i = 0; (i < n) && (str[i] != '\0'); i++){
@@ -869,6 +838,7 @@ bool System::SPI::SPI::isBusy() {
             ||  DL_SPI_isBusy(reg);
 }
 
+#ifdef PROJECT_ENABLE_I2C0 || PROJECT_ENABLE_I2C1
 void System::I2C::I2C::setSCLTarget(uint32_t target, uint32_t clk){
     DL_I2C_ClockConfig clk_config;
     DL_I2C_getClockConfig(reg, &clk_config);
@@ -973,6 +943,7 @@ bool System::I2C::I2C::rx_blocking(uint8_t addr, void * data, buffersize_t size,
 
     return true;
 }
+#endif
 
 void System::CANFD::CANFD::emptyRXFIFO(DL_MCAN_RX_FIFO_NUM fifonum) {
     DL_MCAN_RxFIFOStatus rf;
@@ -1162,6 +1133,11 @@ static_assert(pdFALSE == false,
 #else
     #define MSPM0G3519_RHB_C 0
 #endif
+#ifdef MSPM0G3507_DGS28
+    #define MSPM0G3507_DGS28_C 1
+#else
+    #define MSPM0G3507_DGS28_C 0
+#endif
 
 #define FOOTPRINT_COUNT ( \
     MSPM0G3519_PZ_C + \
@@ -1169,7 +1145,8 @@ static_assert(pdFALSE == false,
     MSPM0G3519_PM_C + \
     MSPM0G3519_PT_C + \
     MSPM0G3519_RGZ_C + \
-    MSPM0G3519_RHB_C )
+    MSPM0G3519_RHB_C + \
+    MSPM0G3507_DGS28_C )
 
 #if FOOTPRINT_COUNT == 0
     #error "No MSPM0G3519 variant defined. Must define exactly one."
