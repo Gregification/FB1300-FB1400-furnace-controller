@@ -38,6 +38,8 @@ int main(){
     System::init();
 
     // print general program info
+
+//    System::UART::uart_ui.setBaudTarget(9600);
     System::UART::uart_ui.setBaudTarget(115200);
     System::UART::uart_ui.nputs(ARRANDN(CLICLEAR CLIRESET));
     System::UART::uart_ui.nputs(ARRANDN(PROJECT_NAME "   " PROJECT_VERSION NEWLINE "\t - " PROJECT_DESCRIPTION NEWLINE "\t - compiled " __DATE__ " , " __TIME__ NEWLINE));
@@ -46,7 +48,7 @@ int main(){
     System::UART::uart_ui.nputs(ARRANDN(CLIRESET NEWLINE));
 
     // init remaining peripherials that are board specific.
-    Board::init();
+//    Board::init();
 
 
 //    WDT::init();

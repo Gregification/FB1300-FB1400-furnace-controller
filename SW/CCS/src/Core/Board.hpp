@@ -29,7 +29,7 @@ namespace Board {
     namespace Eth {
         //w5500 lib from manufacturer: https://github.com/Wiznet/ioLibrary_Driver
 
-        extern SPI::SPI & spi;
+//        extern SPI::SPI & spi;
         const GPIO::GPIO
             cs          = GPIO::PA9,
             reset       = GPIO::PA3; // MCU -> W5500

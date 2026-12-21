@@ -82,11 +82,11 @@ void System::init() {
 
         //target 160Mhz VCO
         constexpr DL_SYSCTL_SYSPLLConfig pll_config = {
-                .rDivClk2x  = 0x0,
+                .rDivClk2x  = 0x1,
                 .rDivClk1   = 0x0,
                 .rDivClk0   = 0x0,
                 .enableCLK2x= DL_SYSCTL_SYSPLL_CLK2X_DISABLE,
-                .enableCLK1 = DL_SYSCTL_SYSPLL_CLK1_ENABLE,
+                .enableCLK1 = DL_SYSCTL_SYSPLL_CLK1_ENABLE, // this is only used for CAN, dosent hurt to leave it on
                 .enableCLK0 = DL_SYSCTL_SYSPLL_CLK0_ENABLE,
                 .sysPLLMCLK = DL_SYSCTL_SYSPLL_MCLK::DL_SYSCTL_SYSPLL_MCLK_CLK0,
                 .sysPLLRef  = DL_SYSCTL_SYSPLL_REF::DL_SYSCTL_SYSPLL_REF_SYSOSC,
@@ -95,10 +95,16 @@ void System::init() {
                 .inputFreq  = DL_SYSCTL_SYSPLL_INPUT_FREQ::DL_SYSCTL_SYSPLL_INPUT_FREQ_16_32_MHZ,
             };
         DL_SYSCTL_configSYSPLL(&pll_config);
-        DL_SYSCTL_setULPCLKDivider(DL_SYSCTL_ULPCLK_DIV::DL_SYSCTL_ULPCLK_DIV_1);
+
+        DL_SYSCTL_setULPCLKDivider(DL_SYSCTL_ULPCLK_DIV::DL_SYSCTL_ULPCLK_DIV_2);
         DL_SYSCTL_setMCLKDivider(DL_SYSCTL_MCLK_DIVIDER::DL_SYSCTL_MCLK_DIVIDER_DISABLE);
+
         DL_SYSCTL_enableMFCLK();
         DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK(DL_SYSCTL_HSCLK_SOURCE::DL_SYSCTL_HSCLK_SOURCE_SYSPLL);
+
+        DL_SYSCTL_enableMFPCLK();
+        DL_SYSCTL_setMFPCLKSource(DL_SYSCTL_MFPCLK_SOURCE::DL_SYSCTL_MFPCLK_SOURCE_SYSOSC); // there is no external HF
+
     }
 
     // must be done after enabling PLL
@@ -131,8 +137,8 @@ void System::init() {
 
         DL_UART_enableFIFOs(uart0.reg);
 
-        DL_GPIO_initPeripheralOutputFunction(IOMUX_PINCM21, IOMUX_PINCM21_PF_UART0_TX); // PA10
-        DL_GPIO_initPeripheralInputFunction(IOMUX_PINCM22, IOMUX_PINCM22_PF_UART0_RX); // PA11
+//        DL_GPIO_initPeripheralOutputFunction(IOMUX_PINCM21, IOMUX_PINCM21_PF_UART0_TX); // PA10
+//        DL_GPIO_initPeripheralInputFunction(IOMUX_PINCM22, IOMUX_PINCM22_PF_UART0_RX); // PA11
         DL_UART_enable(uart0.reg);
     }
     #endif
