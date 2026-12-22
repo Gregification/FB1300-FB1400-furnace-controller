@@ -68,8 +68,8 @@
 /*--- peripheral configuration -------------------------*/
 /* so many pin conflicts. TDS.6.2/10 */
 
-//#define PROJECT_ENABLE_UART0
-#define PROJECT_ENABLE_UART1    // LP
+#define PROJECT_ENABLE_UART0
+//#define PROJECT_ENABLE_UART1    // LP
 //#define PROJECT_ENABLE_UART2
 
 //#define PROJECT_ENABLE_SPI0

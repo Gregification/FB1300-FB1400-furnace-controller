@@ -22,6 +22,32 @@ namespace Board {
 
     /** front panel stuff */
     namespace HMI {
+        /*** usb serial bridge *******************************/
+        const GPIO::GPIO USB_BRIDGE_RESET = GPIO::PA0;
+
+        /*** buzzer ******************************************/
+        extern GPTIMER_Regs& BzTimer;
+        void setBuzzFreq(uint16_t hz);
+        void startBuzzer();
+        void stopBuzzer();
+
+        /*** led driver / switch sense ***********************/
+        extern GPTIMER_Regs& BCTimer;
+
+        /* returns true if switch in REMOTE mode */
+//        bool isREMOTEMode();
+//
+//        void setLED
+
+        constexpr uint32_t BCDutyMax = System::CLK::MFCLK / 1 ;
+        struct __attribute__((__packed__)) BCDutyLUT {
+
+        };
+
+    }
+
+    namespace HTR {
+//        const GPIO::GPIO
 
     }
 
